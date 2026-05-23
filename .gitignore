@@ -1,0 +1,11 @@
+.venv/
+.venv-cuda/
+.hf-cache/
+outputs/
+models/**/*.safetensors
+models/**/*.bin
+models/**/*.pt
+models/**/*.pth
+models/**/*.ckpt
+__pycache__/
+*.pyc
