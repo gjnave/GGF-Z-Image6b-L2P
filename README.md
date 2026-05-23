@@ -2,7 +2,7 @@
 
 ![GGF banner](assets/yout.jpg)
 
-[Download the Quick Installer at: <ill put the address in later>](#)
+[Download the Quick Installer at: https://www.patreon.com/posts/159035976]
 
 Standalone local CUDA app for the experimental no-VAE pixel-space Z-Image 6B / L2P setup.
 
